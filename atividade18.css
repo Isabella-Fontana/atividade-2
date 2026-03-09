@@ -1,0 +1,17 @@
+#fundoModal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #239BA7;
+    justify-content: center;
+    align-items: center;
+ }
+ .modal{
+    background: #A0C878;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+ }

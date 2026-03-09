@@ -1,0 +1,21 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.botao{
+    background-color: rgb(7, 163, 59);
+    color: white;
+    padding: 16px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+.botao:hover{
+    background-color: rgb(59, 135, 221);
+}

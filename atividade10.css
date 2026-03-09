@@ -1,0 +1,8 @@
+.caixa {
+    width: 300px;
+    height: 150px;
+    border-top: 4px solid red;
+    border-right: 4px dashed blue;
+    border-bottom: 4px dotted purple;
+    border-left: 4px double green;
+}

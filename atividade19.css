@@ -1,0 +1,11 @@
+.caixa {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(20, 211, 99);
+    transition: transform 0.5s;
+    align-items: center;
+    
+ }
+ .caixa:hover {
+    transform: scale(1.5);
+ }

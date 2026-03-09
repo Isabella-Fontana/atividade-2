@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+}
+
+.container{
+    display: flex;
+}
+
+.coluna{
+    width: 33%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+}
+
+.Cachorro{
+    background-color: rgb(230, 47, 47);
+}
+
+.Gato{
+    background-color: rgb(79, 79, 241);
+}
+
+.Cavalo{
+    background-color: rgb(43, 221, 43);
+}

@@ -1,0 +1,33 @@
+.botao {
+
+    background-color: rgb(106, 245, 94);
+  
+    color: white;
+  
+    padding: 12px 25px;
+  
+    border: none;
+  
+    border-radius: 8px;
+  
+    font-size: 16px;
+  
+    transition: transform 0.5s, background-color 0.5s;
+
+  
+  }
+  
+  
+  .botao:hover {
+  
+    transform: scale(1.5);
+  
+  }
+  
+  
+  .botao:active {
+  
+    background-color: rgb(55, 82, 199);
+  
+  }
+   

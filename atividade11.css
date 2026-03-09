@@ -1,0 +1,12 @@
+body{
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(rgb(39, 218, 54), rgb(121, 226, 94));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
